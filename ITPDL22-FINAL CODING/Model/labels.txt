@@ -1,0 +1,5 @@
+0 COVID_19
+1 normal
+2 opacity
+3 Pneumonia_Bacterial
+4 Pneumonia_Viral
